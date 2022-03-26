@@ -1,7 +1,10 @@
-###NAME PALLAVI AUTADE
-USN 02FE21BCH019
-ROL NO G04
-GROUP NO 02
+|NAME PALLAVI AUTADE|
+
+|USN 02FE21BCH019|
+
+|ROL NO G04|
+
+|GROUP NO 02|
 
 
  Why do I need to reduce my carbon footprint?  
